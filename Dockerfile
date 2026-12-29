@@ -4,7 +4,7 @@
 #
 # Upgrade: bump BASE (tag and digest together), then push the tag nme/v<upstream version>-nme.<n>.
 # The workflow refuses a tag whose version does not match BASE.
-ARG BASE=ghcr.io/paperclipai/paperclip:2026.1214.0@sha256:c02c4afdcd7557abb4c710fad5c0a8dd0c2d03fe5780e6444ba08775b93c13fc
+ARG BASE=ghcr.io/paperclipai/paperclip:2026.1221.0@sha256:44a97d91f39f463c365e251a331a5a0f31e69c098ecebaeda621f3494bb52470
 FROM ${BASE}
 # The base runs as root (its entrypoint drops to `node`), so apt works and USER stays unchanged.
 RUN apt-get update \
